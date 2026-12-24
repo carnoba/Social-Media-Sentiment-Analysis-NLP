@@ -16,7 +16,7 @@ This project demonstrates a complete textual intelligence workflow:
 4. **Classification**: High-performance Logistic Regression engine for sentiment prediction.
 5. **Insights Engine**: Time-series perception tracking and aesthetic WordCloud generation.
 
-## ✨ Elite Features
+## Features
 
 - **Platform-Agnostic Extraction**: Handles both Reddit and Twitter data structures seamlessly.
 - **Multilingual Support**: Specialized logic for capturing nuances in regional political discourse.
